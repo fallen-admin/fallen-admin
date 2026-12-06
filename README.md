@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-   Ƈυrrᥱᥒtᥣყ trყ𝚒ᥒg to sᥱᥱ how mᥲᥒყ ρᥱoρᥣᥱ 𝙸 ᥴᥲᥒ foᥣᥣow for fυᥒ... will fix readme soon
+   Ƈυrrᥱᥒtᥣყ trყ𝚒ᥒg to sᥱᥱ how mᥲᥒყ ρᥱoρᥣᥱ 𝙸 ᥴᥲᥒ foᥣᥣow for fυᥒ...
 </p>
 
 <p align="center">
