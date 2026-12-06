@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-   Ƈυrrᥱᥒtᥣყ trყ𝚒ᥒg to sᥱᥱ how mᥲᥒყ ρᥱoρᥣᥱ 𝙸 ᥴᥲᥒ foᥣᥣow for fυᥒ...
+   Ƈυrrᥱᥒtᥣყ trყ𝚒ᥒg to sᥱᥱ how mᥲᥒყ ρᥱoρᥣᥱ 𝙸 ᥴᥲᥒ #foᥣᥣow for fυᥒ...
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <div align="center">
 <details>
   <summary>
-    ┆𝙼𝚢 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 ; 𝚏𝚘𝚕𝚕𝚘𝚠 𝚝𝚑𝚎𝚖 𝚝𝚘𝚘!
+    ┆𝙼𝚢 #𝚏𝚛𝚒𝚎𝚗𝚍𝚜 ; 𝚏𝚘𝚕𝚕𝚘𝚠 𝚝𝚑𝚎𝚖 𝚝𝚘𝚘!
   </summary>
 <div align= "center">
    -----------------------------------------
