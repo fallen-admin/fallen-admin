@@ -8,7 +8,7 @@
 
 <p align="center">
 <p align="center">
-   <img width="300" height="300" src="https://64.media.tumblr.com/5785ce3c55444eac0ed3e089dc89c88c/769c83965c976c17-00/s400x600/777390ec893a573acdaee948ea5a22b8d20d5ebe.pnj" />
+   <img width="500" height="300" src="https://files.catbox.moe/tabdjc.png" />
 </p>
 
 <p align="center">
