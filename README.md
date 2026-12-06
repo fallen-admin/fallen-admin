@@ -5,8 +5,10 @@
 <p align="center">
    Ƈυrrᥱᥒtᥣყ trყ𝚒ᥒg to sᥱᥱ how mᥲᥒყ ρᥱoρᥣᥱ 𝙸 ᥴᥲᥒ #foᥣᥣow for fυᥒ...
 </p>
-
 <p align="center">
+   ᴾˡᵉᵃˢᵉ ˢᵗᵒᵖ ᶠᵒˡˡᵒʷⁱⁿᵍ ᵐᵉ ʰᵉʳᵉ, ᵍᵒ ᶠᵒˡˡᵒʷ ᵐʸ ᵐᵃⁱⁿ! (◞ ⸝⸝ ◟)
+</p>
+
 <p align="center">
    <img width="450" height="300" src="https://file.garden/au1asPGbEpA_fc0k/HOeZFf4awAADc_G.png" />
 </p>
