@@ -13,6 +13,10 @@
    <img width="450" height="300" src="https://file.garden/au1asPGbEpA_fc0k/HOeZFf4awAADc_G.png" />
 </p>
 
+<p align="center">
+   ↑ᴹʸ ʷⁱᶠᵉ↑
+</p>
+
 <!--INFO-->
 <div align="center">
 <details>
